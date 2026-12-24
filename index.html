@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#080e0b"><meta name="description" content="Tushar Kumar — IBM i engineering, enterprise modernization and applied AI."><title>Tushar Kumar — Engineering Terminal</title>
+<link rel="stylesheet" href="tushar-i-terminal/style.css"><script src="tushar-i-terminal/app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#workbench">Skip to content</a>
+<header class="topbar">
+  <button class="brand" data-screen="home" aria-label="Home"><span class="brand-mark">T<span>i</span></span><span>TUSHAR<span class="brand-accent">.i</span><small>ENGINEERING TERMINAL</small></span></button>
+  <div class="session"><span class="dot"></span> PORTFOLIO SESSION <span class="session-separator">/</span> EST. 2020</div>
+  <div class="top-actions"><button class="ghost" id="resume-top" data-screen="resume">Résumé</button><a class="link-button" href="https://www.linkedin.com/in/tushar-kumar-44406816b/" target="_blank" rel="noopener">LinkedIn</a></div>
+</header>
+<div class="shell">
+<aside class="sidebar">
+  <div class="side-label">DIRECTORY <span>⌘</span></div>
+  <nav aria-label="Portfolio navigation">
+    <button data-screen="home" class="nav active" aria-current="page"><span class="nav-icon">▣</span><span>Overview<small>HOME</small></span><span class="nav-fkey">F1</span></button>
+    <button data-screen="about" class="nav"><span class="nav-icon">◉</span><span>About me<small>DSPBIO</small></span><span class="nav-fkey">F2</span></button>
+    <button data-screen="experience" class="nav"><span class="nav-icon">⌁</span><span>Experience<small>WRKEXP</small></span><span class="nav-fkey">F3</span></button>
+    <button data-screen="projects" class="nav"><span class="nav-icon">▤</span><span>Projects<small>WRKPRJ</small></span><span class="nav-fkey">F4</span></button>
+    <button data-screen="ai" class="nav"><span class="nav-icon">✳</span><span>AI Lab<small>DSPAI</small></span><span class="nav-fkey">F5</span></button>
+    <button data-screen="skills" class="nav"><span class="nav-icon">⌘</span><span>Tech stack<small>DSPSKL</small></span><span class="nav-fkey">F6</span></button>
+    <button data-screen="education" class="nav"><span class="nav-icon">◇</span><span>Education<small>DSPEDU</small></span><span class="nav-fkey">F7</span></button>
+    <button data-screen="resume" class="nav"><span class="nav-icon">▧</span><span>Résumé<small>DSPCV</small></span><span class="nav-fkey">F8</span></button>
+  </nav>
+  <div class="side-bottom"><div class="system-meta"><span>ENVIRONMENT</span><strong><span class="dot"></span> Portfolio sandbox</strong><small>Interactive simulation<br>No IBM i connection</small></div><div class="side-info">BUILT FOR THE WEB<br><span>IBM i inspired / Not an emulator</span></div></div>
+</aside>
+<main id="workbench" class="workbench" tabindex="-1">
+  <section class="command-panel" aria-label="Command console">
+    <div class="command-heading"><span>COMMAND INPUT</span><span>Type HELP for available commands</span></div>
+    <div id="command-log" aria-live="polite">Ready. Enter a command or select a screen.</div>
+    <form id="command-form"><label for="command">TUSHAR.I <span>›</span></label><input id="command" autocomplete="off" spellcheck="false" placeholder="Enter command..." aria-label="Enter portfolio command"><button type="submit">EXECUTE</button></form>
+    <div class="quick"><button data-command="WRKEXP">WRKEXP</button><button data-command="WRKPRJ">WRKPRJ</button><button data-command="DSPAI">DSPAI</button><button data-command="HELP">HELP</button></div>
+  </section>
+  <div class="screen-head"><div><span class="tiny-corner">◆</span><span id="path-label">TUSHAR.I / OVERVIEW</span></div><span>DISPLAY <b id="screen-index">01</b> / 08</span></div>
+  <div id="screen" class="screen" aria-live="polite"></div>
+  <footer><span>© 2026 Tushar Kumar</span><span>Human expertise. Modern systems.</span></footer>
+</main>
+</div>
+</body></html>
